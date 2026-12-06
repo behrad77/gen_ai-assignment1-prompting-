@@ -1,0 +1,21 @@
+{
+  "pair_id": "Siroos Zanjani-pair3",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "DetectGPT: Zero-Shot Machine-Generated Text Detection using Probability Curvature",
+    "authors": "Eric Mitchell et al.",
+    "year": 2023,
+    "doi_or_url": "2301.11305"
+  },
+  "paper_b": {
+    "title": "Can AI-Generated Text be Reliably Detected?",
+    "authors": "Vinu Sankar Sadasivan et al.",
+    "year": 2025,
+    "doi_or_url": "2303.11156"
+  },
+  "conflicting_claim": "Zero-shot probability-curvature detectors like DetectGPT can reliably distinguish AI-generated text from human-written text in practical settings.",
+  "conflict_type": "Replication failure",
+  "evidence_a": "Section 5.1 (Table 1, p. 5) and Section 5.2 (Figure 5, p. 7): DetectGPT achieves 0.95-0.99 AUROC across models and maintains >0.80 AUROC under partial edits.",
+  "evidence_b": "Section 2.4 (Figure 5, p. 8-9) and Section 4 (Theorem 1, p. 11): Recursive paraphrasing drops DetectGPT's AUROC from 96.5% down to 59.8% (and 25.2% with multiple queries).",
+  "explanation": "Paper A reports high detection accuracy and resilience, while Paper B fails to replicate this robustness under recursive paraphrasing attacks."
+}

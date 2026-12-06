@@ -1,0 +1,21 @@
+{
+  "pair_id": "Siroos Zanjani-pair1",
+  "domain": "computer science / education",
+  "paper_a": {
+    "title": "ChatGPT: The End of Online Exam Integrity?",
+    "authors": "Teo Susnjak",
+    "year": 2022,
+    "doi_or_url": "2212.09292"
+  },
+  "paper_b": {
+    "title": "ChatGPT for Good? On Opportunities and Challenges of Large Language Models for Education",
+    "authors": "Enkelejda Kasneci et al.",
+    "year": 2023,
+    "doi_or_url": "ub.uni-muenchen.de/125071"
+  },
+  "conflicting_claim": "ChatGPT's integration into higher education primarily undermines academic integrity rather than serving as a net positive educational tool.",
+  "conflict_type": "Contradictory results",
+  "evidence_a": "Section 4 and Section 5 (p. 13-14): ChatGPT exhibits critical thinking and generates human-like answers, posing a severe threat to online exam integrity.",
+  "evidence_b": "Section 1.1, Section 1.2, and Section 6 (p. 10): LLMs offer transformative opportunities to personalize learning and develop critical thinking skills.",
+  "explanation": "Paper A views ChatGPT as an acute threat to exams due to undetectable cheating, while Paper B argues it is a beneficial educational tool."
+}

@@ -1,0 +1,21 @@
+{
+  "pair_id": "Siroos Zanjani-pair2",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Large Language Models are Zero-Shot Reasoners",
+    "authors": "Takeshi Kojima et al.",
+    "year": 2022,
+    "doi_or_url": "2205.11916"
+  },
+  "paper_b": {
+    "title": "PlanBench: An Extensible Benchmark for Evaluating Large Language Models on Planning and Reasoning about Change",
+    "authors": "Karthik Valmeekam et al.",
+    "year": 2023,
+    "doi_or_url": "2206.10498"
+  },
+  "conflicting_claim": "Pretrained large language models possess strong innate multi-step reasoning capabilities elicited through simple prompting.",
+  "conflict_type": "Methodological disagreement",
+  "evidence_a": "Section 4.1 (Table 1 & 2, p. 6): Adding 'Let's think step by step' boosts InstructGPT accuracy on MultiArith from 17.7% to 78.7%.",
+  "evidence_b": "Section 7 (Table 1, p. 10) and Appendix A.3 (Table 2, p. 15): On formal planning benchmarks, GPT-4 achieves only 34.3% accuracy, collapsing to 2.0% when obfuscated.",
+  "explanation": "Paper A claims CoT prompting unlocks general reasoning on math tasks, whereas Paper B shows LLMs fail at formal planning and rely on pattern matching."
+}
